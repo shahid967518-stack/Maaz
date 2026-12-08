@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Candy Blast 300</string>
+    <string name="app_subtitle">Sweet Adventure</string>
+    <string name="nav_adventure">Adventure</string>
+    <string name="nav_rewards">Daily Gifts</string>
+    <string name="nav_leaderboard">Leaderboard</string>
+    <string name="action_play_level">Play Level %1$d</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_retry">Try Again</string>
+    <string name="action_next_level">Next Level</string>
+    <string name="action_back_to_map">World Map</string>
+    <string name="action_claim_reward">Claim Reward</string>
+    <string name="action_claimed_today">Claimed Today</string>
+    <string name="action_save_name">Save Name</string>
+    <string name="label_moves">Moves</string>
+    <string name="label_score">Score</string>
+    <string name="label_goal">Goals</string>
+    <string name="label_stars">Stars</string>
+    <string name="label_coins">Coins</string>
+    <string name="label_level_number">Level %1$d</string>
+    <string name="label_world_progress">%1$d / 300 Levels</string>
+    <string name="label_booster_hammer">Hammer</string>
+    <string name="label_booster_shuffle">Shuffle</string>
+    <string name="label_booster_extra_moves">+5 Moves</string>
+    <string name="label_leaderboard_offline_note">Local Hall of Fame — Cloud sync unavailable offline</string>
+    <string name="label_daily_streak">Day %1$d Streak</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_sound_toggle">Toggle sound effects</string>
+    <string name="cd_hero_banner">Candy Kingdom adventure landscape</string>
+    <string name="cd_treasure_chest">Daily reward candy treasure chest</string>
+    <string name="cd_edit_profile">Edit player display name</string>
+</resources>

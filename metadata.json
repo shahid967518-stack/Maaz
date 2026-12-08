@@ -1,0 +1,6 @@
+{
+  "name": "Candy Blast 300",
+  "description": "A colorful 2D Match-3 candy puzzle adventure with 300 unique levels, special candy combos, a global leaderboard, and daily rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
